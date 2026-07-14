@@ -1,11 +1,14 @@
 # WH3 Modmixer - Releases
 
-Public download and auto-update channel for **WH3 Modmixer**, a private fork of
-[modmixer](https://github.com/lebek/modmixer) that adds Total War: WARHAMMER III
-support (alongside RimWorld and Minecraft).
+Download and auto-update channel for **WH3 Modmixer**.
 
-The application source lives in a private repository. This repo holds only the
-built Windows installers, published as GitHub Releases, which the app's in-app
-auto-updater checks hourly.
+> **This is a personal fork - NOT the original Modmixer.**
+> The original [Modmixer](https://github.com/lebek/modmixer) is the RimWorld-focused
+> app. WH3 Modmixer is a fork of it that adds Total War: WARHAMMER III support
+> (alongside RimWorld and Minecraft).
+
+**The source code is kept private while the project is still in development.**
+This repository holds only the built Windows installers, published as GitHub
+Releases, which the app's in-app auto-updater checks.
 
 **Download the latest:** see the Releases section.
